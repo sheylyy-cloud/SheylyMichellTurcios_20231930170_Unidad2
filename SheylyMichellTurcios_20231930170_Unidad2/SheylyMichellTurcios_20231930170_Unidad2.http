@@ -1,0 +1,6 @@
+@SheylyMichellTurcios_20231930170_Unidad2_HostAddress = http://localhost:5218
+
+GET {{SheylyMichellTurcios_20231930170_Unidad2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
